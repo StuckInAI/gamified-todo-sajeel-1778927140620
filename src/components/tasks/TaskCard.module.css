@@ -1,0 +1,179 @@
+.taskCard {
+  animation: fadeIn 0.3s ease;
+}
+
+.completed {
+  opacity: 0.7;
+  background: var(--color-bg-secondary);
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-sm);
+}
+
+.titleRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  flex: 1;
+}
+
+.checkBtn {
+  width: 28px;
+  height: 28px;
+  min-width: 28px;
+  border-radius: var(--radius-full);
+  border: 2px solid var(--color-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-secondary);
+  background: transparent;
+  transition: all var(--transition-fast);
+}
+
+.checkBtn:hover {
+  background: var(--color-secondary);
+  color: white;
+  transform: scale(1.1);
+}
+
+.completedCheck {
+  font-size: var(--font-size-lg);
+}
+
+.title {
+  font-size: var(--font-size-md);
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.titleDone {
+  text-decoration: line-through;
+  color: var(--color-text-muted);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.priority {
+  font-size: var(--font-size-xs);
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+  font-weight: 600;
+}
+
+.priorityLow {
+  background: #E8F5E9;
+  color: #2E7D32;
+}
+
+.priorityMedium {
+  background: #FFF8E1;
+  color: #F57F17;
+}
+
+.priorityHigh {
+  background: #FDEAE6;
+  color: var(--color-danger);
+}
+
+.deleteBtn {
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-muted);
+  transition: all var(--transition-fast);
+}
+
+.deleteBtn:hover {
+  background: #FDEAE6;
+  color: var(--color-danger);
+}
+
+.description {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-light);
+  margin-bottom: var(--space-sm);
+  padding-left: 36px;
+}
+
+.footer {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  padding-top: var(--space-sm);
+  border-top: 1px solid var(--color-border);
+}
+
+.deadlineInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.deadlineBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+}
+
+.deadlineBadge.safe {
+  background: var(--color-accent-mint);
+  color: #2E7D32;
+}
+
+.deadlineBadge.warning {
+  background: #FFF8E1;
+  color: #F57F17;
+}
+
+.deadlineBadge.danger {
+  background: #FDEAE6;
+  color: var(--color-danger);
+}
+
+.deadlineBadge.extension {
+  background: var(--color-accent-lavender);
+  color: #5B3DC8;
+}
+
+.deadlineBadge.overdue {
+  background: #FDEAE6;
+  color: var(--color-danger);
+}
+
+.dateLabel {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+}
+
+.extension {
+  color: var(--color-xp);
+}
+
+.rewards {
+  display: flex;
+  gap: var(--space-sm);
+}
+
+.reward {
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  color: var(--color-text-light);
+}

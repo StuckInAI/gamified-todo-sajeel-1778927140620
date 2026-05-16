@@ -1,0 +1,114 @@
+.navbar {
+  background: var(--color-bg-card);
+  border-bottom: 2px solid var(--color-border);
+  padding: var(--space-sm) var(--space-lg);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: var(--shadow-sm);
+}
+
+.inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.logo {
+  font-size: var(--font-size-xl);
+  animation: float 3s ease-in-out infinite;
+}
+
+.title {
+  font-size: var(--font-size-lg);
+  font-weight: 700;
+  color: var(--color-primary-dark);
+}
+
+.links {
+  display: flex;
+  gap: var(--space-xs);
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  color: var(--color-text-light);
+  transition: all var(--transition-fast);
+}
+
+.link:hover {
+  background: var(--color-bg-secondary);
+  color: var(--color-text);
+}
+
+.linkActive {
+  background: var(--color-primary-light);
+  color: var(--color-primary-dark);
+}
+
+.stats {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.statItem {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+}
+
+.statIcon {
+  font-size: var(--font-size-md);
+}
+
+.statLabel {
+  color: var(--color-text);
+}
+
+.xpBarContainer {
+  width: 60px;
+  height: 8px;
+  background: var(--color-border);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.xpBar {
+  height: 100%;
+  background: linear-gradient(90deg, var(--color-xp), var(--color-accent-lavender));
+  border-radius: var(--radius-full);
+  transition: width var(--transition-normal);
+}
+
+@media (max-width: 768px) {
+  .inner {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .links {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+  }
+  .link span {
+    display: none;
+  }
+}

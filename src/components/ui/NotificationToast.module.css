@@ -1,0 +1,32 @@
+.toast {
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-md);
+  background: var(--color-bg-card);
+  box-shadow: var(--shadow-lg);
+  animation: slideUp 0.3s ease;
+  border-left: 4px solid var(--color-primary);
+  min-width: 250px;
+}
+
+.toast.xp {
+  border-left-color: var(--color-xp);
+}
+
+.toast.coin {
+  border-left-color: var(--color-coin);
+}
+
+.toast.levelup {
+  border-left-color: var(--color-accent-pink);
+  background: linear-gradient(135deg, #FFF8F0, #FFE4F0);
+}
+
+.toast.achievement {
+  border-left-color: var(--color-secondary);
+}
+
+.message {
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: var(--color-text);
+}
